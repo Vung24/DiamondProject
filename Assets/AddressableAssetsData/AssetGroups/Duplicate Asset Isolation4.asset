@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Duplicate Asset Isolation4
+  m_EditorClassIdentifier: 
+  m_GroupName: Duplicate Asset Isolation4
+  m_GUID: a24ab1b24282ce144aa81b6fd9ad64c2
+  m_SerializeEntries:
+  - m_GUID: 3b9cdf26196c25f44bf0a3f3abcdba1c
+    m_Address: Assets/00Game/05OutResource/05UIPopup/rate us/frame (2).png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57be5ffea1285d44eb14fcc1a5e73f4c
+    m_Address: Assets/00Game/05OutResource/00Common/Text Locked Feature_board.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 592793044d314e54d9339ea1efcbc2c6
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Linotte Bold SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca9f5fa95ffab41fb9a615ab714db018
+    m_Address: Packages/com.unity.inputsystem/InputSystem/Plugins/PlayerInput/DefaultInputActions.inputactions
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ddf301ade01ac574296a6dfc4d32f710
+    m_Address: Assets/00Game/05OutResource/0Font/Linotte/Linotte Bold.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: c201b5fd59bc72146b9780c5873bcbdf, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 70273c195b7a68148adb1b797081bd25, type: 2}
+    - {fileID: 11400000, guid: d1702231a9f21f0489be5964ece25129, type: 2}

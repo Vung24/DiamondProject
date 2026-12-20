@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 492da97660fe1b74baa1273051b17ba9, type: 3}
+  m_Name: ShopAssetConfig
+  m_EditorClassIdentifier: 
+  coinSprite: {fileID: 7675826601332790545, guid: dbb09b0a10f256341b4aefe7468c9615, type: 3}
+  removeAdsSprite: {fileID: 0}
+  storageSlotSprite: {fileID: 0}
+  bestValueSprite: {fileID: -7605606799278738814, guid: 828e1defc5ea5f242aabd6b25d3b7d82, type: 3}
+  vacuumSprite: {fileID: 0}
+  freezeSprite: {fileID: 0}
+  swapSprite: {fileID: 0}
+  wandSprite: {fileID: 0}
+  addTraySprite: {fileID: 0}

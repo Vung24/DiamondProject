@@ -1,0 +1,484 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a61f0db701ab4cd9b7e585cbcb4b078b, type: 3}
+  m_Name: AlbumCollectionDataSO
+  m_EditorClassIdentifier: 
+  topics:
+  - id: food
+    title: Food
+    coverLevelNumber: 15
+    titleSprite: {fileID: -1045181238759104467, guid: 288c177f35060104a8bc4a1eb6dde9be, type: 3}
+    rewardSprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+    completionTarget: 14
+    rewardType: 1
+    rewardBoostType: 1
+    rewardAmount: 50
+    pictures:
+    - id: 1
+      levelNumber: 4
+    - id: 2
+      levelNumber: 8
+    - id: 3
+      levelNumber: 10
+    - id: 4
+      levelNumber: 15
+    - id: 5
+      levelNumber: 18
+    - id: 6
+      levelNumber: 25
+    - id: 7
+      levelNumber: 29
+    - id: 8
+      levelNumber: 31
+    - id: 9
+      levelNumber: 34
+    - id: 10
+      levelNumber: 58
+    - id: 11
+      levelNumber: 105
+    - id: 12
+      levelNumber: 115
+    - id: 13
+      levelNumber: 130
+    - id: 14
+      levelNumber: 149
+  - id: marine_life
+    title: Marine Life
+    coverLevelNumber: 53
+    titleSprite: {fileID: 8259489972126323485, guid: 8a55c38b600fcf246a28305f67f49bf9, type: 3}
+    rewardSprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+    completionTarget: 10
+    rewardType: 1
+    rewardBoostType: 1
+    rewardAmount: 80
+    pictures:
+    - id: 1
+      levelNumber: 3
+    - id: 2
+      levelNumber: 9
+    - id: 3
+      levelNumber: 35
+    - id: 4
+      levelNumber: 45
+    - id: 5
+      levelNumber: 53
+    - id: 6
+      levelNumber: 60
+    - id: 7
+      levelNumber: 62
+    - id: 8
+      levelNumber: 112
+    - id: 9
+      levelNumber: 114
+    - id: 10
+      levelNumber: 148
+    - id: 11
+      levelNumber: 157
+  - id: wild_lifes
+    title: Wild Lifes
+    coverLevelNumber: 88
+    titleSprite: {fileID: -7469942470751237897, guid: 37721e6af63fe6c4f981f6f8f8bfd384, type: 3}
+    rewardSprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+    completionTarget: 12
+    rewardType: 1
+    rewardBoostType: 1
+    rewardAmount: 100
+    pictures:
+    - id: 1
+      levelNumber: 12
+    - id: 2
+      levelNumber: 24
+    - id: 3
+      levelNumber: 30
+    - id: 4
+      levelNumber: 41
+    - id: 5
+      levelNumber: 46
+    - id: 6
+      levelNumber: 49
+    - id: 7
+      levelNumber: 80
+    - id: 8
+      levelNumber: 88
+    - id: 9
+      levelNumber: 133
+    - id: 10
+      levelNumber: 150
+    - id: 11
+      levelNumber: 153
+    - id: 12
+      levelNumber: 158
+  - id: plant
+    title: Plant
+    coverLevelNumber: 89
+    titleSprite: {fileID: 8591533231565066105, guid: 236c1d177948280479f3bfdee47e5864, type: 3}
+    rewardSprite: {fileID: 4877825377717948546, guid: a1010ac5edee6b244b36bb9451fea225, type: 3}
+    completionTarget: 17
+    rewardType: 2
+    rewardBoostType: 3
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 2
+    - id: 2
+      levelNumber: 26
+    - id: 3
+      levelNumber: 28
+    - id: 4
+      levelNumber: 42
+    - id: 5
+      levelNumber: 44
+    - id: 6
+      levelNumber: 52
+    - id: 7
+      levelNumber: 75
+    - id: 8
+      levelNumber: 78
+    - id: 9
+      levelNumber: 89
+    - id: 10
+      levelNumber: 99
+    - id: 11
+      levelNumber: 111
+    - id: 12
+      levelNumber: 116
+    - id: 13
+      levelNumber: 132
+    - id: 14
+      levelNumber: 135
+    - id: 15
+      levelNumber: 139
+    - id: 16
+      levelNumber: 152
+    - id: 17
+      levelNumber: 156
+  - id: animal
+    title: Animal
+    coverLevelNumber: 20
+    titleSprite: {fileID: -9032679894510146780, guid: 51d642cbd3fb7ca4990671c6dd6cde50, type: 3}
+    rewardSprite: {fileID: -6993638066116520578, guid: fcfce304946f56e438d7c3f322ec34da, type: 3}
+    completionTarget: 4
+    rewardType: 3
+    rewardBoostType: 1
+    rewardAmount: 15
+    pictures:
+    - id: 1
+      levelNumber: 20
+    - id: 2
+      levelNumber: 104
+    - id: 3
+      levelNumber: 109
+  - id: art_music
+    title: Art & Music
+    coverLevelNumber: 146
+    titleSprite: {fileID: -3295606764009521117, guid: f903a3c3c0315dd4faab66059df3adc1, type: 3}
+    rewardSprite: {fileID: -2040421063949456708, guid: 65d744780ca3aa943a2c899b8e65ce32, type: 3}
+    completionTarget: 5
+    rewardType: 2
+    rewardBoostType: 2
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 50
+    - id: 2
+      levelNumber: 72
+    - id: 3
+      levelNumber: 117
+    - id: 4
+      levelNumber: 126
+    - id: 5
+      levelNumber: 146
+  - id: birds
+    title: Birds
+    coverLevelNumber: 96
+    titleSprite: {fileID: -3043212234144720249, guid: 12f54866a63781141b479582730983ac, type: 3}
+    rewardSprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+    completionTarget: 7
+    rewardType: 1
+    rewardBoostType: 1
+    rewardAmount: 120
+    pictures:
+    - id: 1
+      levelNumber: 13
+    - id: 2
+      levelNumber: 36
+    - id: 3
+      levelNumber: 37
+    - id: 4
+      levelNumber: 65
+    - id: 5
+      levelNumber: 73
+    - id: 6
+      levelNumber: 96
+    - id: 7
+      levelNumber: 113
+    - id: 8
+      levelNumber: 143
+  - id: bugs
+    title: Bugs
+    coverLevelNumber: 22
+    titleSprite: {fileID: 7727492313054507650, guid: 9c52d4430223b0f4bb4f95865cb71bd0, type: 3}
+    rewardSprite: {fileID: -2040421063949456708, guid: 65d744780ca3aa943a2c899b8e65ce32, type: 3}
+    completionTarget: 4
+    rewardType: 2
+    rewardBoostType: 2
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 22
+    - id: 2
+      levelNumber: 33
+    - id: 3
+      levelNumber: 91
+    - id: 4
+      levelNumber: 147
+  - id: cat
+    title: Cat
+    coverLevelNumber: 84
+    titleSprite: {fileID: 1075993247170539406, guid: 151265aebd47870479e8f1d2710da926, type: 3}
+    rewardSprite: {fileID: 8979405933268748967, guid: b7a783a67f1021341945d3582083716c, type: 3}
+    completionTarget: 12
+    rewardType: 2
+    rewardBoostType: 4
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 6
+    - id: 2
+      levelNumber: 27
+    - id: 3
+      levelNumber: 40
+    - id: 4
+      levelNumber: 48
+    - id: 5
+      levelNumber: 59
+    - id: 6
+      levelNumber: 84
+    - id: 7
+      levelNumber: 92
+    - id: 8
+      levelNumber: 97
+    - id: 9
+      levelNumber: 103
+    - id: 10
+      levelNumber: 127
+    - id: 11
+      levelNumber: 131
+    - id: 12
+      levelNumber: 151
+  - id: color
+    title: Color
+    coverLevelNumber: 129
+    titleSprite: {fileID: -4441954925777089144, guid: fc11ee3dfe8893e47a364142b7084325, type: 3}
+    rewardSprite: {fileID: 8979405933268748967, guid: b7a783a67f1021341945d3582083716c, type: 3}
+    completionTarget: 21
+    rewardType: 2
+    rewardBoostType: 4
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 1
+    - id: 2
+      levelNumber: 21
+    - id: 3
+      levelNumber: 23
+    - id: 4
+      levelNumber: 32
+    - id: 5
+      levelNumber: 61
+    - id: 6
+      levelNumber: 76
+    - id: 7
+      levelNumber: 90
+    - id: 8
+      levelNumber: 95
+    - id: 9
+      levelNumber: 101
+    - id: 10
+      levelNumber: 118
+    - id: 11
+      levelNumber: 119
+    - id: 12
+      levelNumber: 124
+    - id: 13
+      levelNumber: 125
+    - id: 14
+      levelNumber: 129
+    - id: 15
+      levelNumber: 137
+    - id: 16
+      levelNumber: 138
+    - id: 17
+      levelNumber: 141
+    - id: 18
+      levelNumber: 144
+    - id: 19
+      levelNumber: 145
+    - id: 20
+      levelNumber: 155
+  - id: fantasy
+    title: Fantasy
+    coverLevelNumber: 83
+    titleSprite: {fileID: 8006752234193166897, guid: d2b43ad9b14af3a409df2cda6bf9d9ba, type: 3}
+    rewardSprite: {fileID: -2040421063949456708, guid: 65d744780ca3aa943a2c899b8e65ce32, type: 3}
+    completionTarget: 6
+    rewardType: 2
+    rewardBoostType: 2
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 19
+    - id: 2
+      levelNumber: 56
+    - id: 3
+      levelNumber: 83
+    - id: 4
+      levelNumber: 86
+    - id: 5
+      levelNumber: 154
+  - id: landscape
+    title: Landscape
+    coverLevelNumber: 94
+    titleSprite: {fileID: -5981993798188634692, guid: 56f06cbd506afe94c8ab7321915f4dcb, type: 3}
+    rewardSprite: {fileID: 8979405933268748967, guid: b7a783a67f1021341945d3582083716c, type: 3}
+    completionTarget: 12
+    rewardType: 2
+    rewardBoostType: 4
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 47
+    - id: 2
+      levelNumber: 51
+    - id: 3
+      levelNumber: 64
+    - id: 4
+      levelNumber: 66
+    - id: 5
+      levelNumber: 67
+    - id: 6
+      levelNumber: 94
+    - id: 7
+      levelNumber: 106
+    - id: 8
+      levelNumber: 107
+    - id: 9
+      levelNumber: 108
+    - id: 10
+      levelNumber: 110
+  - id: object
+    title: Object
+    coverLevelNumber: 121
+    titleSprite: {fileID: -7426820854683231637, guid: 98190c5bb07fd404ebdb5fe1881ce772, type: 3}
+    rewardSprite: {fileID: 4877825377717948546, guid: a1010ac5edee6b244b36bb9451fea225, type: 3}
+    completionTarget: 13
+    rewardType: 2
+    rewardBoostType: 3
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 5
+    - id: 2
+      levelNumber: 7
+    - id: 3
+      levelNumber: 54
+    - id: 4
+      levelNumber: 55
+    - id: 5
+      levelNumber: 57
+    - id: 6
+      levelNumber: 68
+    - id: 7
+      levelNumber: 82
+    - id: 8
+      levelNumber: 98
+    - id: 9
+      levelNumber: 121
+    - id: 10
+      levelNumber: 122
+    - id: 11
+      levelNumber: 123
+    - id: 12
+      levelNumber: 134
+    - id: 13
+      levelNumber: 140
+    - id: 14
+      levelNumber: 142
+  - id: painting
+    title: Painting
+    coverLevelNumber: 93
+    titleSprite: {fileID: 1295955565587498720, guid: 9f9edd96cdfe45f41b2fbb7d6af9c013, type: 3}
+    rewardSprite: {fileID: 8042797901781492456, guid: 4cff860f963277245aef9690ab0ec1b7, type: 3}
+    completionTarget: 9
+    rewardType: 2
+    rewardBoostType: 1
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 11
+    - id: 2
+      levelNumber: 16
+    - id: 3
+      levelNumber: 17
+    - id: 4
+      levelNumber: 39
+    - id: 5
+      levelNumber: 43
+    - id: 6
+      levelNumber: 69
+    - id: 7
+      levelNumber: 93
+    - id: 8
+      levelNumber: 100
+    - id: 9
+      levelNumber: 120
+    - id: 10
+      levelNumber: 128
+    - id: 11
+      levelNumber: 136
+  - id: pixel_arts
+    title: Pixel Arts
+    coverLevelNumber: 77
+    titleSprite: {fileID: 8792418628765242695, guid: 945e4b0d45573ea4abc2bcd8c83f5bc1, type: 3}
+    rewardSprite: {fileID: 8042797901781492456, guid: 4cff860f963277245aef9690ab0ec1b7, type: 3}
+    completionTarget: 12
+    rewardType: 2
+    rewardBoostType: 1
+    rewardAmount: 1
+    pictures:
+    - id: 1
+      levelNumber: 14
+    - id: 2
+      levelNumber: 38
+    - id: 3
+      levelNumber: 63
+    - id: 4
+      levelNumber: 70
+    - id: 5
+      levelNumber: 71
+    - id: 6
+      levelNumber: 74
+    - id: 7
+      levelNumber: 77
+    - id: 8
+      levelNumber: 79
+    - id: 9
+      levelNumber: 81
+    - id: 10
+      levelNumber: 85
+    - id: 11
+      levelNumber: 87
+    - id: 12
+      levelNumber: 102
+  grandPrizeCoins: 500
+  grandPrizeBoosterAmount: 3
+  grandPrizeBoosters: 01000000020000000300000004000000

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4b618bed7394f24a9050ca3cfa4a0c1, type: 3}
+  m_Name: ThemeNodeSO
+  m_EditorClassIdentifier: 
+  allThemeNodeList:
+  - difficultyLevel: 0
+    backgroundNodeSprites: {fileID: -406539106937873308, guid: c51e4aa68e6dcc84ba38d838be977fc5, type: 3}
+    buttonPlaySprites: {fileID: 8887385710105021179, guid: 98a1c1d66d543da46ac689f26439c51f, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    textColor: {r: 0.32941177, g: 0.32941177, b: 0.32941177, a: 1}
+  - difficultyLevel: 1
+    backgroundNodeSprites: {fileID: -6152205856884792185, guid: 73b86ed2599faa8478232424ed857e60, type: 3}
+    buttonPlaySprites: {fileID: -1008713152456170933, guid: 42a435f93542a234dbaeb24224c65f74, type: 3}
+    color: {r: 0.12156863, g: 0.4627451, b: 0.16078432, a: 1}
+    textColor: {r: 0.84313726, g: 0.18039216, b: 0.49803922, a: 1}
+  - difficultyLevel: 2
+    backgroundNodeSprites: {fileID: -2086669485149283146, guid: 810d7318dcd10f84885b1c71d66eb3c7, type: 3}
+    buttonPlaySprites: {fileID: 3139213611540756866, guid: 69ae80c78bd026f4a9e82fe01606786d, type: 3}
+    color: {r: 0.6666667, g: 0.050980393, b: 0, a: 1}
+    textColor: {r: 0.6666667, g: 0.050980393, b: 0, a: 1}
+  - difficultyLevel: 3
+    backgroundNodeSprites: {fileID: -33883568847575937, guid: 71ff1e3e2bedd5a4bb565d0be31ee50f, type: 3}
+    buttonPlaySprites: {fileID: 4128642908960083344, guid: 83e766ce003917344b6081b40e212b0f, type: 3}
+    color: {r: 0.3647059, g: 0.09019608, b: 0.6, a: 1}
+    textColor: {r: 0.3647059, g: 0.09019608, b: 0.6, a: 1}

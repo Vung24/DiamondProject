@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 553d63779d4e492438c5ddb38fa801fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8430618002892083114
+    second: NoFlareCube_5x5_0
+  - first:
+      213: 2577029957436825498
+    second: NoFlareCube_5x5_1
+  - first:
+      213: -2748908014103563531
+    second: NoFlareCube_5x5_2
+  - first:
+      213: -5200725241269505558
+    second: NoFlareCube_5x5_3
+  - first:
+      213: 5043354215015496618
+    second: NoFlareCube_5x5_4
+  - first:
+      213: -8132871679789271469
+    second: NoFlareCube_5x5_5
+  - first:
+      213: 1629280715354532716
+    second: NoFlareCube_5x5_6
+  - first:
+      213: -4469426397005115847
+    second: NoFlareCube_5x5_7
+  - first:
+      213: 4193481236315400683
+    second: NoFlareCube_5x5_8
+  - first:
+      213: -8551508856487440122
+    second: NoFlareCube_5x5_9
+  - first:
+      213: -510300830690975366
+    second: NoFlareCube_5x5_10
+  - first:
+      213: 5992615018918273763
+    second: NoFlareCube_5x5_11
+  - first:
+      213: 4634525215631241334
+    second: NoFlareCube_5x5_12
+  - first:
+      213: 8093750631861671604
+    second: NoFlareCube_5x5_13
+  - first:
+      213: 2771289547300092143
+    second: NoFlareCube_5x5_14
+  - first:
+      213: 2085819340879258953
+    second: NoFlareCube_5x5_15
+  - first:
+      213: 619886039745955149
+    second: NoFlareCube_5x5_16
+  - first:
+      213: -4578769594376105418
+    second: NoFlareCube_5x5_17
+  - first:
+      213: 4827672619648150025
+    second: NoFlareCube_5x5_18
+  - first:
+      213: 7456481884214059519
+    second: NoFlareCube_5x5_19
+  - first:
+      213: 7925208505447477158
+    second: NoFlareCube_5x5_20
+  - first:
+      213: -6948384268053963623
+    second: NoFlareCube_5x5_21
+  - first:
+      213: 4462543684852559731
+    second: NoFlareCube_5x5_22
+  - first:
+      213: 3825412546855317098
+    second: NoFlareCube_5x5_23
+  - first:
+      213: 7767210907011525262
+    second: NoFlareCube_5x5_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1096
+        width: 104
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650ba9cf79d600b80800000000000000
+      internalID: -8430618002892083114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_1
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1053
+        width: 118
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fdf84b71373c320800000000000000
+      internalID: 2577029957436825498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_2
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1053
+        width: 119
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2f12bb9bae9d9d0800000000000000
+      internalID: -2748908014103563531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_3
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1053
+        width: 119
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae139bb92ff43d7b0800000000000000
+      internalID: -5200725241269505558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_4
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1053
+        width: 119
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabb77e00f79df540800000000000000
+      internalID: 5043354215015496618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_5
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 797
+        width: 215
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356735a0c4c322f80800000000000000
+      internalID: -8132871679789271469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_6
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 779
+        width: 215
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6be916ad2e5c9610800000000000000
+      internalID: 1629280715354532716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_7
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 777
+        width: 215
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e81c83f5869f1c0800000000000000
+      internalID: -4469426397005115847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_8
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 777
+        width: 215
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be968d667fc323a30800000000000000
+      internalID: 4193481236315400683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_9
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 777
+        width: 215
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601957bb000f25980800000000000000
+      internalID: -8551508856487440122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 521
+        width: 215
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71e312291c0be8f0800000000000000
+      internalID: -510300830690975366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_11
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 521
+        width: 234
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e26b460c9b0a2350800000000000000
+      internalID: 5992615018918273763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_12
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 521
+        width: 233
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6707a4cf024215040800000000000000
+      internalID: 4634525215631241334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_13
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 521
+        width: 214
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b655b03157c25070800000000000000
+      internalID: 8093750631861671604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 521
+        width: 214
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8339c0929957620800000000000000
+      internalID: 2771289547300092143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 265
+        width: 214
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9456fbea3a152fc10800000000000000
+      internalID: 2085819340879258953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_16
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 265
+        width: 214
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d450840a1174a9800800000000000000
+      internalID: 619886039745955149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_17
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 265
+        width: 214
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6325ad23051f470c0800000000000000
+      internalID: -4578769594376105418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_18
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 266
+        width: 213
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ae1026ba65ff240800000000000000
+      internalID: 4827672619648150025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_19
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 275
+        width: 118
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1e6be74ceba7760800000000000000
+      internalID: 7456481884214059519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_20
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 19
+        width: 118
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afe91a652ffbfd60800000000000000
+      internalID: 7925208505447477158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_21
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 19
+        width: 118
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c1bb38251629f90800000000000000
+      internalID: -6948384268053963623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_22
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 19
+        width: 118
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fac4a76d32eed30800000000000000
+      internalID: 4462543684852559731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_23
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 19
+        width: 118
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e22a68178961530800000000000000
+      internalID: 3825412546855317098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoFlareCube_5x5_24
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 20
+        width: 118
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a26ffda2daacb60800000000000000
+      internalID: 7767210907011525262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NoFlareCube_5x5_0: -8430618002892083114
+      NoFlareCube_5x5_1: 2577029957436825498
+      NoFlareCube_5x5_10: -510300830690975366
+      NoFlareCube_5x5_11: 5992615018918273763
+      NoFlareCube_5x5_12: 4634525215631241334
+      NoFlareCube_5x5_13: 8093750631861671604
+      NoFlareCube_5x5_14: 2771289547300092143
+      NoFlareCube_5x5_15: 2085819340879258953
+      NoFlareCube_5x5_16: 619886039745955149
+      NoFlareCube_5x5_17: -4578769594376105418
+      NoFlareCube_5x5_18: 4827672619648150025
+      NoFlareCube_5x5_19: 7456481884214059519
+      NoFlareCube_5x5_2: -2748908014103563531
+      NoFlareCube_5x5_20: 7925208505447477158
+      NoFlareCube_5x5_21: -6948384268053963623
+      NoFlareCube_5x5_22: 4462543684852559731
+      NoFlareCube_5x5_23: 3825412546855317098
+      NoFlareCube_5x5_24: 7767210907011525262
+      NoFlareCube_5x5_3: -5200725241269505558
+      NoFlareCube_5x5_4: 5043354215015496618
+      NoFlareCube_5x5_5: -8132871679789271469
+      NoFlareCube_5x5_6: 1629280715354532716
+      NoFlareCube_5x5_7: -4469426397005115847
+      NoFlareCube_5x5_8: 4193481236315400683
+      NoFlareCube_5x5_9: -8551508856487440122
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

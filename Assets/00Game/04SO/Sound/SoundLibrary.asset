@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a513682c64098240b19ff4f185cea62, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: 
+  sounds:
+  - id: 0
+    clip: {fileID: 8300000, guid: 644cc11a457c1a347ad07393c4b43de8, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 1
+    clip: {fileID: 8300000, guid: 644cc11a457c1a347ad07393c4b43de8, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 2
+    clip: {fileID: 8300000, guid: 644cc11a457c1a347ad07393c4b43de8, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 3
+    clip: {fileID: 0}
+    volume: 1
+    pitch: 1
+  - id: 4
+    clip: {fileID: 8300000, guid: 3702c75119e05964fb9df0b1d4aac29e, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 5
+    clip: {fileID: 8300000, guid: 9dd9a94a746660e40b00b24a1cdb5b51, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 6
+    clip: {fileID: 8300000, guid: 92e15ed272709f94bb84e92a27bd9a62, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 7
+    clip: {fileID: 8300000, guid: b86ce060d77de9c4492327608e525279, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 8
+    clip: {fileID: 8300000, guid: 2ef0d47010719774b929b538b9fc377b, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 9
+    clip: {fileID: 8300000, guid: eaea892aac803eb4ba7ffba4c9ce6524, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 10
+    clip: {fileID: 8300000, guid: 7bcce4d80a430d3488c8d0deeb7c1746, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 11
+    clip: {fileID: 8300000, guid: d22ee002c23711e459acd59605e96594, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 12
+    clip: {fileID: 8300000, guid: 281f558cf96e8d843a319d48a5d7340a, type: 3}
+    volume: 1
+    pitch: 1
+  - id: 13
+    clip: {fileID: 8300000, guid: 3702c75119e05964fb9df0b1d4aac29e, type: 3}
+    volume: 1
+    pitch: 1
+  backgroundMusic: {fileID: 8300000, guid: 8d070b641283d7e4e825b8d597b2f21f, type: 3}
+  backgroundMusicVolume: 1
+  comboVoices:
+  - {fileID: 8300000, guid: 0eab79c81a356dc429a8d478d03ca5d1, type: 3}
+  - {fileID: 8300000, guid: 819118e8e4046184a8efbd1fc780ed95, type: 3}
+  - {fileID: 8300000, guid: f04b3dd6bbe9b324aa2bd84e64ae25f6, type: 3}
+  - {fileID: 8300000, guid: 1832a00f7d0fd0547be9c4ab2d86852d, type: 3}
+  - {fileID: 8300000, guid: 98d85a6c8ec0cbd46b688b6ce7eb8e1b, type: 3}
+  - {fileID: 8300000, guid: 67e4981ade9460e47a0df77220832641, type: 3}
+  - {fileID: 8300000, guid: 77cd3bfc163c3ed469c92ac66c1d1123, type: 3}
+  - {fileID: 8300000, guid: 77cd3bfc163c3ed469c92ac66c1d1123, type: 3}
+  - {fileID: 8300000, guid: 77cd3bfc163c3ed469c92ac66c1d1123, type: 3}
+  - {fileID: 8300000, guid: 77cd3bfc163c3ed469c92ac66c1d1123, type: 3}

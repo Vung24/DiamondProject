@@ -1,0 +1,953 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Level Thumbnails
+  m_EditorClassIdentifier: 
+  m_GroupName: Level Thumbnails
+  m_GUID: 492b1f6f39744f24cb9d855cc563f2d6
+  m_SerializeEntries:
+  - m_GUID: 01106aa56fd0a164cbba729909309bb6
+    m_Address: LevelThumbnail/Campaign/146
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02fd3b3f2ae92e14f8f84b2e3cebe4eb
+    m_Address: LevelThumbnail/Campaign/104
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03e4a4464458b1049a50f5cc1c798af9
+    m_Address: LevelThumbnail/Campaign/014
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 064f940c700d7e648bd32773aa8a5b2f
+    m_Address: LevelThumbnail/Campaign/067
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 070f369ea5234fa4a8eb1685f93a72c2
+    m_Address: LevelThumbnail/Daily/021
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 076e380ea5476ca42a13e334d031d552
+    m_Address: LevelThumbnail/Campaign/004
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 07dcb80004c75544399ddd7bc370996b
+    m_Address: LevelThumbnail/Campaign/117
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0905605edf7cebb4bad945adffc31f9e
+    m_Address: LevelThumbnail/Campaign/105
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b0ec637ece8db64fa9d7343bd640998
+    m_Address: LevelThumbnail/Campaign/043
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b2cbbe4c72496640aaba9e39ef3dd63
+    m_Address: LevelThumbnail/Daily/006
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b7139f7f516109449d6738d53f7dc2f
+    m_Address: LevelThumbnail/Campaign/145
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ba8691d27da05c499a64fafc784e7d9
+    m_Address: LevelThumbnail/Daily/020
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0bf4efcd1e62ccd408f351d46f3b1d78
+    m_Address: LevelThumbnail/Campaign/153
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0eb5782f6dcc0ad4bb3f0269ee954c63
+    m_Address: LevelThumbnail/Campaign/068
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f1a401ef47a7584aab4849ceaa138e3
+    m_Address: LevelThumbnail/Campaign/030
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f8471c8685ebe5419e1646bdfa4cc34
+    m_Address: LevelThumbnail/Campaign/128
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 139329266bf39ec4bbda02e579355b41
+    m_Address: LevelThumbnail/Campaign/148
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 143ff1ff55592de43b2daa73ba4eda17
+    m_Address: LevelThumbnail/Campaign/075
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16621d4aaff01e1479ed6fa855496544
+    m_Address: LevelThumbnail/Daily/013
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 173621547c4f7694c9c90e770e2b110c
+    m_Address: LevelThumbnail/Campaign/054
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c0c4a586bb453f41b8049b75f6aae4c
+    m_Address: LevelThumbnail/Campaign/126
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d3d6a1cf3b70434dba75a0e7ab9e812
+    m_Address: LevelThumbnail/Daily/009
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 255dbe6b717264143b3872b6f8a140d7
+    m_Address: LevelThumbnail/Campaign/137
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2719cfb0f9d83624fb1d3ac0066e8caf
+    m_Address: LevelThumbnail/Campaign/077
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 284616d871dd6f64c87b363f183952c7
+    m_Address: LevelThumbnail/Campaign/010
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28f547a2940ed274a8d9b965c3584fa4
+    m_Address: LevelThumbnail/Campaign/085
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 291509007e1958147aa5c3d2f032b294
+    m_Address: LevelThumbnail/Daily/012
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 294673a53472bee499c43b6f72e62d96
+    m_Address: LevelThumbnail/Campaign/140
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b2df7673303d694a935d2d9875c5114
+    m_Address: LevelThumbnail/Campaign/035
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c165b3ff767a5a46afa8c5f3d3f2128
+    m_Address: LevelThumbnail/Daily/027
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3398db859b950024bbbe4e21a17fb510
+    m_Address: LevelThumbnail/Campaign/086
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35077defa10a854458115edd77cbbf03
+    m_Address: LevelThumbnail/Campaign/029
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 385f24b650dcda841979df64010f0dff
+    m_Address: LevelThumbnail/Campaign/156
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3893ee3dc26a84b4281b4d2651ecdd83
+    m_Address: LevelThumbnail/Campaign/052
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39c85be9b1db4ad4d81854f0f219a319
+    m_Address: LevelThumbnail/Campaign/118
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39f4384e0e272bd46ab9507347ca48d8
+    m_Address: LevelThumbnail/Campaign/005
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c1ff5043aef4714fab30016b8d3e698
+    m_Address: LevelThumbnail/Campaign/099
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3caddf2be2a7ebf47b6f0150b95f1cf6
+    m_Address: LevelThumbnail/Campaign/155
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ea4a613f6dbb2c4483844d7f3fcb5eb
+    m_Address: LevelThumbnail/Campaign/090
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 402a4538dddd17f4da911caa6081d88f
+    m_Address: LevelThumbnail/Campaign/123
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4286f45c20679b14fb2fe29ad576928e
+    m_Address: LevelThumbnail/Campaign/143
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4328e86f19b02fb408a37bda662563d0
+    m_Address: LevelThumbnail/Campaign/008
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44afefb61443fe140bcfe513a4ffe08d
+    m_Address: LevelThumbnail/Campaign/136
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 472e74f175978a94c86eb5dbd81bc2d1
+    m_Address: LevelThumbnail/Campaign/020
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48872cc33307edb429923f29f7c4e190
+    m_Address: LevelThumbnail/Campaign/036
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bebbd59c7a18f64dba4091ecf5e995b
+    m_Address: LevelThumbnail/Daily/026
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4cb6409aeeb2cb74b8b27cc9277b736a
+    m_Address: LevelThumbnail/Campaign/133
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50f75c56cad55884fa73801ca674a0ed
+    m_Address: LevelThumbnail/Campaign/066
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51f30c8e627922145894a0e1ad8c804e
+    m_Address: LevelThumbnail/Campaign/009
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52683f73872ee3c41b38bae38ab41dc3
+    m_Address: LevelThumbnail/Campaign/018
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5289fcfdca2b2864eb04dae404d4d39f
+    m_Address: LevelThumbnail/Daily/018
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53add90e2693f5644b689bb50d34d06a
+    m_Address: LevelThumbnail/Campaign/115
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53fa525fb9ab14545a48b75d8acb5d8f
+    m_Address: LevelThumbnail/Daily/017
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 543e3b450a8d0d64a99c90818aaa0e4c
+    m_Address: LevelThumbnail/Campaign/048
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5472c34cc697faf4aa6d08f60f0326c9
+    m_Address: LevelThumbnail/Campaign/135
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54d45eda141978e43b478cd063995021
+    m_Address: LevelThumbnail/Daily/008
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5551230680f033347bfe435a93c4e64b
+    m_Address: LevelThumbnail/Daily/016
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56849e051a5a33c46ada57db158ebab1
+    m_Address: LevelThumbnail/Campaign/046
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57b670524b72c234ab04974b87f804e0
+    m_Address: LevelThumbnail/Campaign/031
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57fa8f1649e824f468ad04227c2cebcc
+    m_Address: LevelThumbnail/Campaign/039
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5bb9b7ba7a2f7c243a3f9c4ffe86caa7
+    m_Address: LevelThumbnail/Campaign/098
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5d177c62e52b95349872737deadb9659
+    m_Address: LevelThumbnail/Campaign/019
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e60499926335d845a2773967d9549c5
+    m_Address: LevelThumbnail/Campaign/119
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5fca5abfebdd3734194bdd79fa9f560b
+    m_Address: LevelThumbnail/Campaign/049
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60925ad345ceaff43844abf660e08d1e
+    m_Address: LevelThumbnail/Campaign/150
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60fe2316b7e39924e879822dbec2f3db
+    m_Address: LevelThumbnail/Campaign/151
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 610feffdb059677499363b6198446f0e
+    m_Address: LevelThumbnail/Campaign/074
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61e210f920644d5429d2a1761ae4407c
+    m_Address: LevelThumbnail/Daily/004
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62106a5e37a2e014ab182b304afe1a82
+    m_Address: LevelThumbnail/Campaign/154
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62ba070163950f846b3e55de749ca3bc
+    m_Address: LevelThumbnail/Campaign/093
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6407dab5bf6f1724aafd53fca8b31928
+    m_Address: LevelThumbnail/Daily/011
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6531a3ce5d906ad48b6342e4e3a93304
+    m_Address: LevelThumbnail/Campaign/087
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66b9535d011bd6d4083d4d6f1a25644c
+    m_Address: LevelThumbnail/Campaign/033
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67046445d159fbc4db668ed763ee45d8
+    m_Address: LevelThumbnail/Campaign/138
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 676b3cadd725c3649bd60b5f0d6cc256
+    m_Address: LevelThumbnail/Campaign/106
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67f124f4744c98e4196e7ed9653a8b36
+    m_Address: LevelThumbnail/Campaign/058
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ab5987de3dcf2a4f9421206acb763d0
+    m_Address: LevelThumbnail/Campaign/002
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6afa133308848974b81cb5261db04e8c
+    m_Address: LevelThumbnail/Daily/014
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6cf894bfdec844b4680aa8e94a4e633e
+    m_Address: LevelThumbnail/Campaign/097
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d494d25173b562478d940fcf97af2f3
+    m_Address: LevelThumbnail/Campaign/141
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d8fa1856918f19489e6e004538b04b7
+    m_Address: LevelThumbnail/Campaign/088
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70430388eb8a50a4894f5f49920faf5b
+    m_Address: LevelThumbnail/Campaign/091
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70903a7967708f54aa303e32f7c7471e
+    m_Address: LevelThumbnail/Campaign/016
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70b378ccdff97244a8d6d70c0de16d1b
+    m_Address: LevelThumbnail/Campaign/109
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70df3c4b34060b44798523a4dcfaac09
+    m_Address: LevelThumbnail/Daily/002
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71ce4ba8d550f7046972a70be7da518e
+    m_Address: LevelThumbnail/Campaign/094
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74a8d409f92a99b458c82952920f8a3e
+    m_Address: LevelThumbnail/Campaign/001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75d7840a507bc8940a29368f704c4de8
+    m_Address: LevelThumbnail/Campaign/108
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75f72e59a6023944c9980b99cb5bc636
+    m_Address: LevelThumbnail/Campaign/127
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76fbc3e507ed2244ab9df64d298382a4
+    m_Address: LevelThumbnail/Campaign/116
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7957018b1f990e445a65e8b7461039be
+    m_Address: LevelThumbnail/Campaign/022
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ac487052f381fd429a7738064e949b6
+    m_Address: LevelThumbnail/Campaign/107
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7caa0fe8bf427d945bae01f450fb8339
+    m_Address: LevelThumbnail/Campaign/050
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cb0c1313665f954d9803656a77d5ec3
+    m_Address: LevelThumbnail/Campaign/101
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e99cfb609e96924383e907b0f47233e
+    m_Address: LevelThumbnail/Campaign/134
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7fa9abc359df1f54aaa8872f01d498a3
+    m_Address: LevelThumbnail/Campaign/079
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 810a87a30a2aee242a7859594e109eea
+    m_Address: LevelThumbnail/Campaign/011
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85576636454ad4d46871d2bfd60e1d82
+    m_Address: LevelThumbnail/Daily/010
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 855f348a7f4cf094a8c07f4e6c1121af
+    m_Address: LevelThumbnail/Campaign/012
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 857d5de0bf1617d498589781f4537221
+    m_Address: LevelThumbnail/Campaign/003
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86cbed75f18173242ba8e92ec8c8cbb4
+    m_Address: LevelThumbnail/Campaign/007
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 893788760fb00e34da4e2ac91f452e7c
+    m_Address: LevelThumbnail/Campaign/064
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b9d794f5a4fa6b4aa48868227bcc22e
+    m_Address: LevelThumbnail/Campaign/013
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8eea2a50073ef924ab19ae71d4c7eefe
+    m_Address: LevelThumbnail/Campaign/026
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90d0630242cc37c478f2363daf25e7c1
+    m_Address: LevelThumbnail/Campaign/100
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 911754b08d74907469a35a184b1e187a
+    m_Address: LevelThumbnail/Daily/028
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92e16f62dd53ab248b0c5cbacc362586
+    m_Address: LevelThumbnail/Campaign/073
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92ea7847b5ad6704db023b020e705931
+    m_Address: LevelThumbnail/Campaign/149
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94847974fd4619d40a88362b79ba3b02
+    m_Address: LevelThumbnail/Campaign/040
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94e1cb77a8221aa488c7428a5b1c5953
+    m_Address: LevelThumbnail/Daily/022
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94f01ca453409214587d6e22634e10a5
+    m_Address: LevelThumbnail/Campaign/125
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9756bcbe325f46540bf56ada87bb7907
+    m_Address: LevelThumbnail/Campaign/080
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 979c0332e23f20943a23da716b280d87
+    m_Address: LevelThumbnail/Campaign/078
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98923c701b24f5a41aaa3f2867dd8bc2
+    m_Address: LevelThumbnail/Campaign/059
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99171b159d4ce8248844c27a0c9ca805
+    m_Address: LevelThumbnail/Campaign/023
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a1748e953079cc40b113d095dfb5406
+    m_Address: LevelThumbnail/Campaign/070
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c5172309f8f6f24da35be65c94f0d25
+    m_Address: LevelThumbnail/Campaign/069
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c7df14db2b58424e9ab4e4e1ae7bf0b
+    m_Address: LevelThumbnail/Campaign/053
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9cf9ee599638e314290287ed4826280a
+    m_Address: LevelThumbnail/Campaign/057
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e02b0d67cb3f5742bb8e484d5f3e535
+    m_Address: LevelThumbnail/Campaign/072
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f26999f16068504da5d735284441fb8
+    m_Address: LevelThumbnail/Campaign/042
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0a2368b238acb847a603c5a3bf0d534
+    m_Address: LevelThumbnail/Campaign/051
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a46329e32a761024fa03da62c02bd0a3
+    m_Address: LevelThumbnail/Daily/025
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6dac87a8aec9284c816f19fb6dc9d7c
+    m_Address: LevelThumbnail/Campaign/041
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a89b5beebb0916a498a9201924cd1ea0
+    m_Address: LevelThumbnail/Daily/023
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aba73eb46eb9e0946a86b98512b21c8b
+    m_Address: LevelThumbnail/Campaign/071
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac2f4d923a0fc094db76b2e806048b8c
+    m_Address: LevelThumbnail/Campaign/017
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b08f0049ad3498c4dad30b4f1499652b
+    m_Address: LevelThumbnail/Campaign/124
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1166e492eac9d743a492923ae001eaf
+    m_Address: LevelThumbnail/Campaign/129
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3b2847a7fb3dd440bbe37888737203a
+    m_Address: LevelThumbnail/Campaign/027
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b41c6c46af82c58468973637ef45f499
+    m_Address: LevelThumbnail/Daily/015
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7c68aaec0c6727419fc0092d7e7750c
+    m_Address: LevelThumbnail/Campaign/096
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8a18cd32ad2f544381c2cc6dd834d09
+    m_Address: LevelThumbnail/Campaign/025
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b90981d7f8fa0894087af75fdb9f0c14
+    m_Address: LevelThumbnail/Campaign/132
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b94d0709881bd7a48986b9a4af962b13
+    m_Address: LevelThumbnail/Campaign/095
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba4b5652be0ad7b429c44703aa3ce94e
+    m_Address: LevelThumbnail/Campaign/083
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb35e7922c763134a82deb4f8a5a725e
+    m_Address: LevelThumbnail/Campaign/110
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbac63c1532b2154c837215a6f610f5b
+    m_Address: LevelThumbnail/Campaign/063
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc94dbae5b9ec804aaf43dfd7d1ae073
+    m_Address: LevelThumbnail/Campaign/045
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: beed2a7601fdcd74f803765770a76d4e
+    m_Address: LevelThumbnail/Campaign/113
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c29cadb8b8f30d0429a8fb781cd83a60
+    m_Address: LevelThumbnail/Campaign/111
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3a42ae18e386ee419580adf57b01cf6
+    m_Address: LevelThumbnail/Campaign/120
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4973842557eb6944890725433da5977
+    m_Address: LevelThumbnail/Daily/001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4973a6a31a1d934cb1bb888fcd69c7d
+    m_Address: LevelThumbnail/Campaign/044
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4cf200a0bde2514fab9b51b127fdff5
+    m_Address: LevelThumbnail/Campaign/121
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4fc17e8618300845ab4781043e26e84
+    m_Address: LevelThumbnail/Campaign/158
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c80edc82a99020e45880501a792b715f
+    m_Address: LevelThumbnail/Campaign/152
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8952873bf79e9c478246cd867ae55c4
+    m_Address: LevelThumbnail/Campaign/081
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8af964cd088a4646bb3de9fa5f6cfe6
+    m_Address: LevelThumbnail/Campaign/028
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9f35c84504cf1f4a866e8a1d5b39582
+    m_Address: LevelThumbnail/Campaign/034
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca5c493054684f248bbfccc238bc5c9d
+    m_Address: LevelThumbnail/Campaign/092
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb44c23369bdf69419371c72ef8e104a
+    m_Address: LevelThumbnail/Campaign/047
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbbb3ee33718e6842b35f7be7319c79c
+    m_Address: LevelThumbnail/Campaign/015
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc0d035c9df11434a9c63368bfae2ffe
+    m_Address: LevelThumbnail/Daily/007
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd4a11d5f5b1e8b4da476fd69cb02ecc
+    m_Address: LevelThumbnail/Campaign/114
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd790d2145a14cd48a7d301c1c83640f
+    m_Address: LevelThumbnail/Campaign/065
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce335aa84b111034cb4e513fbcc0fa11
+    m_Address: LevelThumbnail/Daily/024
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfd4c8065dc757b4791db0ace42864f4
+    m_Address: LevelThumbnail/Daily/005
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0e98aeba56e9bc48bdb89f698d80b85
+    m_Address: LevelThumbnail/Campaign/131
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d15c122f902640642b7858fe8503844a
+    m_Address: LevelThumbnail/Campaign/060
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d661143d464b07743b73faa2b05aa53e
+    m_Address: LevelThumbnail/Campaign/037
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7bd592b91ec6c74fa178bcb99443eb7
+    m_Address: LevelThumbnail/Campaign/157
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d882a71de8d2f2a4c9ebd8cdb9936a08
+    m_Address: LevelThumbnail/Campaign/089
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d935cd4d7b4c7234c92d25c546e115e3
+    m_Address: LevelThumbnail/Campaign/130
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dcc52be6e470a2f4fb9be4259b3f9407
+    m_Address: LevelThumbnail/Campaign/084
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dec5b0c9344566048ac110299892674c
+    m_Address: LevelThumbnail/Campaign/103
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df37ab3a51962b84fb8b3dd1ca8e5c76
+    m_Address: LevelThumbnail/Campaign/102
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df8f613053001f6429e73876c925429d
+    m_Address: LevelThumbnail/Campaign/144
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dfdf64b02f0b9cb449fb81e2d2152f1d
+    m_Address: LevelThumbnail/Campaign/082
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e203f14aacc791f4ab2245a65224279d
+    m_Address: LevelThumbnail/Campaign/142
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4732fc671cb93d4cb71fd90688be937
+    m_Address: LevelThumbnail/Campaign/032
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4aff9a6d051a2a4bbca9c6a038d10ea
+    m_Address: LevelThumbnail/Campaign/056
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5650e8fc5a91bc42945fe9fa5d0a9b9
+    m_Address: LevelThumbnail/Campaign/112
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6d7933861936ff4b9ecfda1d70356c1
+    m_Address: LevelThumbnail/Campaign/006
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e99eca8c9d5d5ef47913377f074e4f0d
+    m_Address: LevelThumbnail/Campaign/038
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0625cb796068404a8d668b188583aa9
+    m_Address: LevelThumbnail/Campaign/024
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0dc067c318feed43b240c1853efd4a0
+    m_Address: LevelThumbnail/Daily/019
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2964c580023f8c438d8b55275cc4f14
+    m_Address: LevelThumbnail/Campaign/122
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f524394a9bc2f2f49b886723acaf8d61
+    m_Address: LevelThumbnail/Campaign/147
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f651b62c6c8c9524588bd2838baf16a5
+    m_Address: LevelThumbnail/Campaign/139
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f65d01ff7fa143d4db2f838aaa7b9382
+    m_Address: LevelThumbnail/Campaign/062
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6bb3154cbebcee41a45049d76f1fb36
+    m_Address: LevelThumbnail/Campaign/076
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f71221b5ebe01eb49bfd3d8d7600489d
+    m_Address: LevelThumbnail/Campaign/061
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa71add3cdf2a914da5acac71ac3da23
+    m_Address: LevelThumbnail/Daily/003
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: faed06430397ca945b0ca31818c65b36
+    m_Address: LevelThumbnail/Campaign/021
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbe043deb044b0b4c83587c4bf24add9
+    m_Address: LevelThumbnail/Campaign/055
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: c201b5fd59bc72146b9780c5873bcbdf, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d359720fd71f7d740ad109b5ea4b72c4, type: 2}
+    - {fileID: 11400000, guid: 77a3e7b92f4b9e5499f337b5368607d9, type: 2}

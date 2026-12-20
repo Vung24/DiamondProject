@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b715c41b15a16c64e8ee3cd0c4740112, type: 3}
+  m_Name: bundle_storage_slot
+  m_EditorClassIdentifier: 
+  productId: com.diamond.puzzle.game.storage_slot_bundle
+  priceText: $5.99
+  section: 0
+  displayOrder: 0
+  artwork: {fileID: 191590979268346676, guid: 692cf2be3e22ad249aeb671c200f61c8, type: 3}
+  showBestValue: 0
+  rewards:
+  - type: 2
+    boosterType: 0
+    quantity: 1
+  - type: 3
+    boosterType: 1
+    quantity: 1
+  - type: 3
+    boosterType: 2
+    quantity: 1
+  - type: 3
+    boosterType: 3
+    quantity: 1
+  - type: 3
+    boosterType: 4
+    quantity: 1

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 734b9922ea1c4ce59432c20bc2e3d04a, type: 3}
+  m_Name: ThemeTitleSO
+  m_EditorClassIdentifier:
+  titleSprites:
+  - {fileID: -4867470890195056378, guid: f9cf7d5c8a3028246b6f5924012e8f53, type: 3}
+  - {fileID: -3072508769584065547, guid: b34ba651998630a41a1467511803dea2, type: 3}
+  - {fileID: 3203869189189401718, guid: 3893bcc2905172541a91ac3e73078c8b, type: 3}
+  - {fileID: -7255184955356125659, guid: 8c1e9f83f74205d46b8953b02f080106, type: 3}
+  - {fileID: 6166789822984941387, guid: e9dd8e954bea1694fa0afa5608a56771, type: 3}
+  - {fileID: -6565464860848692643, guid: 50d4a79f378feba44921cbed56f6b9bd, type: 3}
+  - {fileID: 5370837236833873308, guid: d5fd6003df8ef8c41abf17a6838480b2, type: 3}
+  outlineColors:
+  - {r: 0.14509805, g: 0.5019608, b: 0.7294118, a: 1}
+  - {r: 0.19607843, g: 0.4392157, b: 0.011764706, a: 1}
+  - {r: 0, g: 0.2784314, b: 0.69411767, a: 1}
+  - {r: 0.6862745, g: 0.22745098, b: 0, a: 1}
+  - {r: 0.80784315, g: 0.11764706, b: 0.3764706, a: 1}
+  - {r: 0.3372549, g: 0.21568628, b: 0.8117647, a: 1}
+  - {r: 0.75686276, g: 0.11764706, b: 0.11764706, a: 1}

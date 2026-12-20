@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a542eb5d56cecf49bbc2c35a92e2e31, type: 3}
+  m_Name: BuyBoostDataSO
+  m_EditorClassIdentifier: 
+  boosts:
+  - boostType: 3
+    titleSprite: {fileID: 7551392181434577665, guid: 6821373d8fbb35c4fbb18fabba266806, type: 3}
+    description: 'Randomly pick 14 canvas
+
+      diamonds to match colors'
+    icon: {fileID: 4877825377717948546, guid: a1010ac5edee6b244b36bb9451fea225, type: 3}
+    rewardQuantity: 1
+    rewardedPlacement: boost_swap
+    rewardedLabel: Free
+  - boostType: 4
+    titleSprite: {fileID: 8979405933268748967, guid: d122989eb6f50bc4ca4dba44c1ac7bd4, type: 3}
+    description: 'Auto-match fixed-grid
+
+      diamonds to slots'
+    icon: {fileID: 8979405933268748967, guid: b7a783a67f1021341945d3582083716c, type: 3}
+    rewardQuantity: 1
+    rewardedPlacement: boost_lollipop
+    rewardedLabel: Free
+  - boostType: 1
+    titleSprite: {fileID: 7637588740618303777, guid: 82f220e2257ccb843a6f38e1fe080b61, type: 3}
+    description: 'Clear storage bar diamonds
+
+      & auto-match to slots'
+    icon: {fileID: 8042797901781492456, guid: 4cff860f963277245aef9690ab0ec1b7, type: 3}
+    rewardQuantity: 1
+    rewardedPlacement: boost_vacuum
+    rewardedLabel: Free
+  - boostType: 2
+    titleSprite: {fileID: -2040421063949456708, guid: 5ebbe5bf3ca01a44596df3b2924c875b, type: 3}
+    description: 'Freeze the level countdown
+
+      for 120 seconds'
+    icon: {fileID: -2040421063949456708, guid: 65d744780ca3aa943a2c899b8e65ce32, type: 3}
+    rewardQuantity: 1
+    rewardedPlacement: boost_freeze
+    rewardedLabel: Free

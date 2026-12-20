@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Phuoc_VFX_Outline
+  m_Shader: {fileID: 4800000, guid: 71433f19aef8f0c478d35dafb2a3b9aa, type: 3}
+  m_ShaderKeywords: _KEYWORD0_KEY1
+  m_LightmapFlags: 0
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainText:
+        m_Texture: {fileID: 2800000, guid: d594caf59c864e80bc13dcda43fc39fb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask:
+        m_Texture: {fileID: 2800000, guid: 007edeeef3c5f974e8b9092c53a15bde, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _Contrast: 1
+    - _Cutoff: 0.5
+    - _Keyword0: 0
+    - _Rotation: 30
+    - _Xspeed: 0.3
+    - _Yspeed: 0.3
+    - __dirty: 0
+    m_Colors:
+    - _Color: {r: 1.4980392, g: 1.4980392, b: 1.4980392, a: 1}
+  m_BuildTextureStacks: []

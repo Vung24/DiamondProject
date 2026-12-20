@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615798949279",
+    "project_id": "diamond-puzzle-2bc3a",
+    "storage_bucket": "diamond-puzzle-2bc3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615798949279:android:c1e20977c820f9c11769aa",
+        "android_client_info": {
+          "package_name": "com.diamond.puzzle.game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkAu_GaLTdI3zltpmK36dVVsFrrhCdgMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

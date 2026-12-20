@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Duplicate Asset Isolation1
+  m_EditorClassIdentifier: 
+  m_GroupName: Duplicate Asset Isolation1
+  m_GUID: f573de53d6701d442affcd6bac74a0e6
+  m_SerializeEntries:
+  - m_GUID: 0277e23f9cda1264bbe023c9fdf09e6a
+    m_Address: Assets/00Game/05OutResource/03Shop/300c.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0349d271d080eb14884ac4d7df299f32
+    m_Address: Assets/00Game/05OutResource/03Shop/Epic Bundle 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ad7f687131b1204badc9631f1fdd99a
+    m_Address: Assets/00Game/04SO/ShopConfigs/coin_pack_300.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 168c7983783b84e4791e313559d355cd
+    m_Address: Assets/00Game/05OutResource/03Shop/Super bundle 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2751e8de4b14ad34888c3311edf510bf
+    m_Address: Assets/00Game/05OutResource/03Shop/1900c.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e9c86ddc5b70844caa5391a8e91e5a2
+    m_Address: Assets/00Game/05OutResource/03Shop/900c.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30bdf969d7cded64faec215527c39a51
+    m_Address: Assets/00Game/05OutResource/03Shop/title.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33870639abd8d854db392c2a7b891251
+    m_Address: Assets/00Game/04SO/ShopConfigs/coin_pack_1900.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34aa1bb3303e1544797c2366447774d3
+    m_Address: Assets/00Game/05OutResource/05UIPopup/Profile/Element/frame.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37ec01a1e6c18ca4789c798880706a51
+    m_Address: Assets/00Game/02Prefabs/UIs/BottomTab/ShopPanel.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39121913fcc390d42b59400c64a7abe2
+    m_Address: Assets/00Game/04SO/ShopConfigs/pack_remove_ads.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f9b381ccadad4841aa6ab61747b495a
+    m_Address: Assets/00Game/05OutResource/03Shop/remove ads.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52c81f20b7b46c34095afe05dcdefd98
+    m_Address: Assets/00Game/05OutResource/00Common/! 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 646aa81cee8444c428b5ef939cb77134
+    m_Address: Assets/00Game/05OutResource/03Shop/longer button ads.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 689155f692ea3e241be80e35c6f89d21
+    m_Address: Assets/00Game/05OutResource/03Shop/15kc.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 692cf2be3e22ad249aeb671c200f61c8
+    m_Address: Assets/00Game/05OutResource/03Shop/storage slot bundle.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c30a6c277070db41a65a30114822a46
+    m_Address: Assets/00Game/05OutResource/UI_UXHOME/Home/Home/Topbar/+.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6cfbf075272151347b9e2c641fb43e3e
+    m_Address: Assets/00Game/05OutResource/03Shop/36kc.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7328ad92bc4560148911f255026beeab
+    m_Address: Assets/00Game/04SO/ShopConfigs/ShopAssetConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d5d83ae54b8deb448454a4e4d6b4ecb
+    m_Address: Assets/00Game/05OutResource/03Shop/basic bundle 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82538124fc3d5b242b5ec36d52bec3f4
+    m_Address: Assets/00Game/05OutResource/05UIPopup/settings/settings.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 828e1defc5ea5f242aabd6b25d3b7d82
+    m_Address: Assets/00Game/05OutResource/03Shop/best value.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87f83d6cd930f094e957eb92063732a7
+    m_Address: Assets/00Game/04SO/ShopConfigs/coin_pack_6000.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8930f9031f91abd4eb7c67b29eead2ac
+    m_Address: Assets/00Game/04SO/ShopConfigs/ShopConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c7a7e7f2e2cad8459ec67db6490d39c
+    m_Address: Assets/00Game/05OutResource/03Shop/6000c.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 928434ceaf7c1624abeaea0fa9900ad3
+    m_Address: Assets/00Game/05OutResource/03Shop/free coin_frame.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94a5c862c398bf2459af0ad2da2bb4d9
+    m_Address: Assets/00Game/05OutResource/03Shop/Giant bundle 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 957857d557f37cc4989a2a585098f74c
+    m_Address: Assets/00Game/04SO/ShopConfigs/coin_pack_15000.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 961b74bb9074ce9459da8c35079b54e4
+    m_Address: Assets/00Game/04SO/ShopConfigs/bundle_storage_slot.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ead3e99671304346bb702a3e0c6c6ea
+    m_Address: Assets/00Game/05OutResource/03Shop/remove ads bundle.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a8d9007c565ea4f46900c8c733e9afe0
+    m_Address: Assets/00Game/05OutResource/05UIPopup/rate us/light.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6961742cf0039c43a6dfb26008ce858
+    m_Address: Assets/00Game/02Prefabs/UIs/Shop/ShopMediumBundleItem.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba322261a2410c64295348b7b0ee2a4f
+    m_Address: Assets/00Game/05OutResource/03Shop/Great Bundle 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da14d3058caa6e64b8bd5530946db425
+    m_Address: Assets/00Game/05OutResource/00Common/dash line ngang.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: daef684614421be4bb94b37a7294aae1
+    m_Address: Assets/00Game/05OutResource/03Shop/next video in.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e32c7e5148df92642a3ce32091c7c8b4
+    m_Address: Assets/00Game/05OutResource/03Shop/frame coins.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5fffc934ae6ac641a510f1bcc258487
+    m_Address: Assets/00Game/04SO/ShopConfigs/coin_pack_900.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebb3335adc76cfe469e2848c40746115
+    m_Address: Assets/00Game/04SO/ShopConfigs/coin_pack_36000.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: c201b5fd59bc72146b9780c5873bcbdf, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e08a99fd7b072274691bce2b1e19f828, type: 2}
+    - {fileID: 11400000, guid: 12779bfd74aba1c49a378a96715bc9b2, type: 2}

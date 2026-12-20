@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<dependencies>
+    <androidPackages>
+        <androidPackage spec="com.applovin.mediation:pubmatic-adapter:5.2.0.0">
+            <repositories>
+                <repository>https://repo.pubmatic.com/artifactory/public-repos</repository>
+            </repositories>
+        </androidPackage>
+    </androidPackages>
+    <iosPods>
+        <iosPod name="AppLovinMediationPubMaticAdapter" version="5.2.0.0" />
+    </iosPods>
+</dependencies>

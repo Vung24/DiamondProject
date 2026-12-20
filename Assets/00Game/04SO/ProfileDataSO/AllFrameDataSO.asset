@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e6f9c22564c59540a1dd71b36d76e48, type: 3}
+  m_Name: AllFrameDataSO
+  m_EditorClassIdentifier: 
+  allFrameDataList:
+  - frameName: 1
+    frameNameID: Normal
+    frameNoBackgroundSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - frameName: 2
+    frameNameID: 2
+    frameNoBackgroundSprite: {fileID: 6937817954938267909, guid: c3b040b6d700f6f468ade3593504606a, type: 3}
+    isNew: 0
+  - frameName: 3
+    frameNameID: 3
+    frameNoBackgroundSprite: {fileID: -6470460504253458178, guid: de37d43fc47230f4b9d86e69223faf65, type: 3}
+    isNew: 0
+  - frameName: 4
+    frameNameID: 4
+    frameNoBackgroundSprite: {fileID: -4178046375966092550, guid: fb241b37c30ddb745afebfd3a6fb567d, type: 3}
+    isNew: 0
+  - frameName: 5
+    frameNameID: 5
+    frameNoBackgroundSprite: {fileID: 4130640169021434097, guid: 13e7ca86a517b07469aa2d28b2650764, type: 3}
+    isNew: 0
+  - frameName: 6
+    frameNameID: 6
+    frameNoBackgroundSprite: {fileID: 3465286685962602723, guid: 9a7be26bb4c2f9143ad5c5d28b3981c3, type: 3}
+    isNew: 0
+  - frameName: 7
+    frameNameID: 7
+    frameNoBackgroundSprite: {fileID: 7028616704906629411, guid: 104d387e71547af48a0872e84853331e, type: 3}
+    isNew: 0
+  - frameName: 8
+    frameNameID: 8
+    frameNoBackgroundSprite: {fileID: 8288426215254106694, guid: 481184fba8745f843b0e6c51aa972edd, type: 3}
+    isNew: 0
+  - frameName: 9
+    frameNameID: 9
+    frameNoBackgroundSprite: {fileID: 4113829005332862926, guid: abc3ca6fc8464f2448335caf9b790e54, type: 3}
+    isNew: 0
+  - frameName: 10
+    frameNameID: 10
+    frameNoBackgroundSprite: {fileID: -5099292496197868168, guid: 4cb5ea80262cae84d983412fd276adfd, type: 3}
+    isNew: 0
+  - frameName: 11
+    frameNameID: 11
+    frameNoBackgroundSprite: {fileID: -2966200626249415253, guid: fba80dc400499414b92e2ff1f3bbc835, type: 3}
+    isNew: 0
+  - frameName: 12
+    frameNameID: 12
+    frameNoBackgroundSprite: {fileID: -1540426309290004842, guid: 50bad58079f5924428cd3623e7e69fbe, type: 3}
+    isNew: 0
+  - frameName: 13
+    frameNameID: 13
+    frameNoBackgroundSprite: {fileID: 8389134475083476877, guid: 97ffb6b0ddffbb645b31b96aefeda0ea, type: 3}
+    isNew: 0
+  - frameName: 14
+    frameNameID: 14
+    frameNoBackgroundSprite: {fileID: -6270953770400647376, guid: 191eeb871927aff4493d3986c3916c96, type: 3}
+    isNew: 0
+  - frameName: 15
+    frameNameID: 15
+    frameNoBackgroundSprite: {fileID: 4349915267927364619, guid: 105eb4e6bcfb2064ea335958c9677ef4, type: 3}
+    isNew: 0
+  - frameName: 16
+    frameNameID: 16
+    frameNoBackgroundSprite: {fileID: 7680820834086852892, guid: e8f947de2a1fa0d48abffa2507a2f4cb, type: 3}
+    isNew: 0
+  - frameName: 17
+    frameNameID: 17
+    frameNoBackgroundSprite: {fileID: 6660783624410144326, guid: 8b7722782ac63c44ea021316be6e7dac, type: 3}
+    isNew: 0
+  - frameName: 19
+    frameNameID: 19
+    frameNoBackgroundSprite: {fileID: 7157561037332017152, guid: ce0b3c987a2fb0b468cedd83207b8af4, type: 3}
+    isNew: 0
+  - frameName: 20
+    frameNameID: 20
+    frameNoBackgroundSprite: {fileID: 4164744761163438241, guid: 3ccbf4efcc2fa6b43bb137cec2ca9dbe, type: 3}
+    isNew: 0
+  - frameName: 21
+    frameNameID: 21
+    frameNoBackgroundSprite: {fileID: -5750353039905602045, guid: 30722087860bd00418ccbf0b34da5b2a, type: 3}
+    isNew: 0
+  - frameName: 22
+    frameNameID: 22
+    frameNoBackgroundSprite: {fileID: -7371509505491802261, guid: 3a336ac35023cda478ebb2d6223e3ee5, type: 3}
+    isNew: 0

@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f1fef916e0d4c4a9a2f44ec38f23f3d, type: 3}
+  m_Name: LoginRewardData
+  m_EditorClassIdentifier: 
+  rewards:
+  - rewards:
+    - sprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+      quantity: 30
+      type: 0
+      boosterType: 0
+      durationMinutes: 0
+  - rewards:
+    - sprite: {fileID: 8979405933268748967, guid: b7a783a67f1021341945d3582083716c, type: 3}
+      quantity: 1
+      type: 1
+      boosterType: 4
+      durationMinutes: 0
+  - rewards:
+    - sprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+      quantity: 50
+      type: 0
+      boosterType: 0
+      durationMinutes: 0
+  - rewards:
+    - sprite: {fileID: 4877825377717948546, guid: a1010ac5edee6b244b36bb9451fea225, type: 3}
+      quantity: 1
+      type: 1
+      boosterType: 3
+      durationMinutes: 0
+  - rewards:
+    - sprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+      quantity: 80
+      type: 0
+      boosterType: 0
+      durationMinutes: 0
+  - rewards:
+    - sprite: {fileID: 8042797901781492456, guid: 4cff860f963277245aef9690ab0ec1b7, type: 3}
+      quantity: 1
+      type: 1
+      boosterType: 1
+      durationMinutes: 0
+  - rewards:
+    - sprite: {fileID: 7675826601332790545, guid: a9e35b41f45964d44aab82b5135b66d1, type: 3}
+      quantity: 120
+      type: 0
+      boosterType: 0
+      durationMinutes: 0
+    - sprite: {fileID: -6993638066116520578, guid: 6a234abcb119f3e46b498022ccf2a0e1, type: 3}
+      quantity: 1
+      type: 2
+      boosterType: 0
+      durationMinutes: 30
+    - sprite: {fileID: -2040421063949456708, guid: 65d744780ca3aa943a2c899b8e65ce32, type: 3}
+      quantity: 1
+      type: 1
+      boosterType: 2
+      durationMinutes: 0

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b715c41b15a16c64e8ee3cd0c4740112, type: 3}
+  m_Name: coin_pack_300
+  m_EditorClassIdentifier: 
+  productId: com.diamond.puzzle.game.coin_pack_1
+  priceText: $1.99
+  section: 2
+  displayOrder: 0
+  artwork: {fileID: 2165297511285552725, guid: 0277e23f9cda1264bbe023c9fdf09e6a, type: 3}
+  showBestValue: 0
+  rewards:
+  - type: 0
+    boosterType: 0
+    quantity: 300

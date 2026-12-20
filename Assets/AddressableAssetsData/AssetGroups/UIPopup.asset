@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UIPopup
+  m_EditorClassIdentifier: 
+  m_GroupName: UIPopup
+  m_GUID: 9be6cd901f71f7949b97e9aeb3fea27d
+  m_SerializeEntries:
+  - m_GUID: 08b19b0cee3469546a050bd25449d775
+    m_Address: Canvas_LoginPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12a489ab7a34c8849b61aa8ff90db5b6
+    m_Address: Canvas_RemoveAdsBundle
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21e7cb14c989b8a488a7933a51168eab
+    m_Address: Canvas_NoInternet
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28d1d0d68f85a15459c6bb66313bcb97
+    m_Address: Canvas_TitleTopicPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3658be9ac673e404bb5fe55a641b4ffc
+    m_Address: Canvas_LevelFailedBannerPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 454defa56ab5f5847b1b69cf285362dc
+    m_Address: Canvas_PausePopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 677d2e13263d2d24a9156a941b5063e3
+    m_Address: Canvas_LevelHard
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 965590b73c45a054dbbfc91768249188
+    m_Address: Canvas_WinPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 997bf196856c8974389c1c6db9de1393
+    m_Address: Canvas_LosePopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5b12bd8952bf1c429b14f0e7426a354
+    m_Address: Canvas_StarterPack
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8727b618af010c41958057283345dec
+    m_Address: Canvas_QuitLevel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eaaff89ac874dba4cbd08d541cddc126
+    m_Address: Canvas_RefillLivesPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8750838793528a4d94555ca48b348ad
+    m_Address: Canvas_OutOfTime
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb0da57dabe102046a7386d51b2917c6
+    m_Address: Canvas_LevelFailedRetryPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: c201b5fd59bc72146b9780c5873bcbdf, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 14eca1e5f85b1ab4d88568434abc4400, type: 2}
+    - {fileID: 11400000, guid: 2a12a0988515e444a8ffdb1543af4048, type: 2}

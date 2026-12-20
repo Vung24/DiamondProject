@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81467ac8fb57e074bb814b3f1fac82fd, type: 3}
+  m_Name: AvatarItemUIThemeSO
+  m_EditorClassIdentifier: 
+  avatarItemUITheme:
+    avatarBackgroundSprites:
+    - {fileID: 21300000, guid: 064f4c4e28971484081893a492a9cc2c, type: 3}
+    - {fileID: 21300000, guid: cfb76260e3df81c4c8b709f6783064c1, type: 3}
+    buttonSprites:
+    - {fileID: 21300000, guid: a94b17fad1188f24baef5cf940f7387d, type: 3}
+    - {fileID: 21300000, guid: 70c75bc548acbef40b531a5eed94a0b0, type: 3}
+    - {fileID: 21300000, guid: a94b17fad1188f24baef5cf940f7387d, type: 3}

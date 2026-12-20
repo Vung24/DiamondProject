@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c34dc08596ea6f04bb32d4d46a6d8d4a, type: 3}
+  m_Name: ItemVisualConfig
+  m_EditorClassIdentifier: 
+  entries:
+  - colorState: 1
+    sprites:
+      unmatched: {fileID: 3057729042810172867, guid: d93cc034441535a48aa39e7fa7c97b4a, type: 3}
+      locked: {fileID: -6558764363577771393, guid: 71fce3c33f5b7804cb1a5ac573170f24, type: 3}
+  - colorState: 2
+    sprites:
+      unmatched: {fileID: 2063826154672905881, guid: 0dca547927c719249bbc516c1d31639e, type: 3}
+      locked: {fileID: -7799045852075002361, guid: a64dc36342cdfd644a074ec53aeff8db, type: 3}
+  - colorState: 3
+    sprites:
+      unmatched: {fileID: -2615874204119335, guid: 5dd07858802139a4baf1068126b43778, type: 3}
+      locked: {fileID: 327419684080104640, guid: 34ec852dd0b4b9c45b2eb41fda8fc3e5, type: 3}
+  - colorState: 4
+    sprites:
+      unmatched: {fileID: 2931661829077144855, guid: d8d54df55c243864b9a9e856b7671159, type: 3}
+      locked: {fileID: -1743641746401385359, guid: 6306cc00c3f37d3499c81b2207acfc91, type: 3}
+  - colorState: 6
+    sprites:
+      unmatched: {fileID: -4219490322882848277, guid: 522d8ae2c19d8834f9e8c18973b14636, type: 3}
+      locked: {fileID: 2117600944021583677, guid: 380f8c05499e2554a9b5a19980584c69, type: 3}
+  - colorState: 5
+    sprites:
+      unmatched: {fileID: 8166710274925509176, guid: eb80c62bcec977c489ff741c2da8b599, type: 3}
+      locked: {fileID: 7570138762486858766, guid: c7e578c2deb7dfa4fbc26ccfd2366adc, type: 3}
+  - colorState: 7
+    sprites:
+      unmatched: {fileID: -8425141836431729757, guid: 6497464d4e2298147905adc1d6d848dd, type: 3}
+      locked: {fileID: 1254343962978232563, guid: 7cf284db236af53469017692504e0cac, type: 3}
+  - colorState: 8
+    sprites:
+      unmatched: {fileID: 4966732595609684114, guid: f76694ebb5a0985499694dccbbd25bae, type: 3}
+      locked: {fileID: -6401418373412216869, guid: 60214ba7808f8f241bb6946291244ca9, type: 3}
+  - colorState: 9
+    sprites:
+      unmatched: {fileID: -6099873399732076034, guid: b3f2f21a66e864b439a5af9e7972e823, type: 3}
+      locked: {fileID: 4131370245292468612, guid: 86b6dfaaeea74ec45a87c3963e91146a, type: 3}
+  - colorState: 10
+    sprites:
+      unmatched: {fileID: -6410442598547967069, guid: b709d6361f2b7924db86fb5e0d4606b8, type: 3}
+      locked: {fileID: 6225777140075344540, guid: 8536fcebd2a796348a2e9a7c400b9c38, type: 3}
+  - colorState: 11
+    sprites:
+      unmatched: {fileID: -6920274672158514710, guid: 9bdc4e4b4662b7141ae71620c464b08b, type: 3}
+      locked: {fileID: -8782323351696725165, guid: 02adafb3f11eb7f40bc2914f7e1b44a6, type: 3}
+  - colorState: 12
+    sprites:
+      unmatched: {fileID: -2093324750932669864, guid: 3ffebda5e05e6c641997fb4ded302ba5, type: 3}
+      locked: {fileID: -6424148060628796501, guid: b54be898385614d4abdd9e2e3c915cf9, type: 3}
+  - colorState: 13
+    sprites:
+      unmatched: {fileID: -1225508067467401213, guid: 4d3fb55c4d84c2840a0b906ac7bc7439, type: 3}
+      locked: {fileID: 8469151637888589839, guid: 6cb7593eb5f94e74ea1c2e5a94c7c251, type: 3}
+  - colorState: 14
+    sprites:
+      unmatched: {fileID: -8739915947529084049, guid: fd6ad60742418514782ca620a597acfe, type: 3}
+      locked: {fileID: 4448802885579615964, guid: 903ef34f35516754b99946fb88c34441, type: 3}
+  - colorState: 17
+    sprites:
+      unmatched: {fileID: -543065302414226958, guid: b5a019a82377db44da90ca35d44215d9, type: 3}
+      locked: {fileID: 645270109830622165, guid: 2233661d9a98c774884151c8ba44bb9a, type: 3}
+  - colorState: 39
+    sprites:
+      unmatched: {fileID: 1669490993913548592, guid: d3ca933a00d7bc240894331f7a68df54, type: 3}
+      locked: {fileID: -2011952872580047514, guid: b9b21dfe6a8bb6548aacf13fed7b4993, type: 3}
+  - colorState: 33
+    sprites:
+      unmatched: {fileID: 1620505313434328584, guid: 30708f3d8e67015429ece65ef42ad461, type: 3}
+      locked: {fileID: -2866342385426051435, guid: d5de43eef179d36429c8ba8b9b9674c2, type: 3}
+  - colorState: 30
+    sprites:
+      unmatched: {fileID: 3273187744099624924, guid: 5ec0b60b672033a45bb09b03fa7ecf7a, type: 3}
+      locked: {fileID: 3273187744099624924, guid: 973c8efd85b16c2419e543567c66f7f8, type: 3}
+  - colorState: 26
+    sprites:
+      unmatched: {fileID: -241673516757495250, guid: 85f393e74488f864093b9a61537cfd79, type: 3}
+      locked: {fileID: 7441075862085985171, guid: c2bf494bbfb89a14d879ce7e048544fa, type: 3}
+  - colorState: 36
+    sprites:
+      unmatched: {fileID: -8758656383408650705, guid: f316d52dbbb5c9d49a31d83468aadfd1, type: 3}
+      locked: {fileID: 1713983577133184142, guid: a5b02e51160d1fa4694d80b4d515c653, type: 3}
+  - colorState: 48
+    sprites:
+      unmatched: {fileID: 7955209966997362604, guid: c104119f764258e4c84e0660a53e1c14, type: 3}
+      locked: {fileID: -3001214128800301608, guid: 7c11f52f287224145b6ec3c9d68871c6, type: 3}
+  - colorState: 27
+    sprites:
+      unmatched: {fileID: 2711878310295894921, guid: 8acf208df9485a0478658ba1c58638cb, type: 3}
+      locked: {fileID: -6452562096640030033, guid: d929c14a1408220498470f61e942cf1a, type: 3}
+  - colorState: 24
+    sprites:
+      unmatched: {fileID: -1372068464998688099, guid: 6542fc217a7de794098456f164e1e17c, type: 3}
+      locked: {fileID: -2080734074473155802, guid: 9f1a69263cd65c24196307a2bc867b7c, type: 3}
+  - colorState: 21
+    sprites:
+      unmatched: {fileID: 8021363254477377826, guid: b901de63ffd7e50499618d71f9038acc, type: 3}
+      locked: {fileID: 3655490053329272790, guid: e76ec7be7cfab204e9d9e04ba0eb1866, type: 3}
+  - colorState: 28
+    sprites:
+      unmatched: {fileID: -521432114164010848, guid: 87fb092cc2ecba74a9c4943e66a40224, type: 3}
+      locked: {fileID: -2774239250136186417, guid: 2d19842afd2347e45a82cb04fd9d02b4, type: 3}
+  - colorState: 34
+    sprites:
+      unmatched: {fileID: 1322890409765739682, guid: 0552fd5856d265f4380421aaec02e496, type: 3}
+      locked: {fileID: 3546509281322070982, guid: 351722224fb9dac47be7ec1a20d5db92, type: 3}
+  - colorState: 22
+    sprites:
+      unmatched: {fileID: 1250766342393553535, guid: ac05410b68205134dac2a8b603e332b6, type: 3}
+      locked: {fileID: -4856591122439890346, guid: f8ad8d6a041e0974a892bbc6643d15f3, type: 3}
+  - colorState: 52
+    sprites:
+      unmatched: {fileID: 7434067829166763271, guid: 66868b2b48d72a54abf63ba136138509, type: 3}
+      locked: {fileID: -3450755774924560114, guid: 3674755b8ab5afc40a8fb3e864c079a3, type: 3}
+  - colorState: 53
+    sprites:
+      unmatched: {fileID: -5030683161799669070, guid: dfaa41e3d10815c48bfa897d11656065, type: 3}
+      locked: {fileID: 3920346700537920209, guid: f0a8f6cea92549a49b85a6e977b6c5cd, type: 3}
+  - colorState: 46
+    sprites:
+      unmatched: {fileID: 7652352508642325170, guid: 6471738c7e16d3845b221d7015386117, type: 3}
+      locked: {fileID: 9055519089712926210, guid: ecde570438b7bdd4194243c7ee060e3a, type: 3}
+  - colorState: 18
+    sprites:
+      unmatched: {fileID: 4360390788417139489, guid: 4e824f132afb6bf45bd875f2decc51f4, type: 3}
+      locked: {fileID: 2625028883650514352, guid: d4438c2e98b9e2e43b0366d4a3ab05aa, type: 3}
+  - colorState: 31
+    sprites:
+      unmatched: {fileID: 7081527322082503550, guid: 74386adcdcdb62647a20d070b142040d, type: 3}
+      locked: {fileID: 1502280367367982157, guid: fac58ae43cc7c5c46803c9c5b0645eda, type: 3}
+  - colorState: 35
+    sprites:
+      unmatched: {fileID: 7053319087218546204, guid: d09ef1027bf02904999e08edd066b535, type: 3}
+      locked: {fileID: 5718778047808235104, guid: 1fbbaa39c76b01e4099349b0c58cf335, type: 3}
+  - colorState: 56
+    sprites:
+      unmatched: {fileID: -2254067477610239497, guid: 60f93837b9db4f649b3447a19ab6430b, type: 3}
+      locked: {fileID: -7985572012151328018, guid: 207009dcbc33d6b4391cd1b6b78821cc, type: 3}
+  - colorState: 57
+    sprites:
+      unmatched: {fileID: -8697436415398693858, guid: 94ef88986d6b4cb4487c3e69d052bc8d, type: 3}
+      locked: {fileID: -5173210741937662314, guid: 79af369e836ffcc45a13e7b19a1d914e, type: 3}
+  - colorState: 58
+    sprites:
+      unmatched: {fileID: 1462011242740180672, guid: c02eb9a7a6a124847a49f8b2ace4bfd4, type: 3}
+      locked: {fileID: 9202816969754042101, guid: ac39b5afa7b14304287db29e17ab3a51, type: 3}
+  - colorState: 59
+    sprites:
+      unmatched: {fileID: 6176913521112252816, guid: f620791f1507bb94baa5a64267851844, type: 3}
+      locked: {fileID: -645947633980411698, guid: 193814a8b9bead54f8fb5e81ae087a49, type: 3}
+  - colorState: 60
+    sprites:
+      unmatched: {fileID: 1655921489673168708, guid: 83d40ae9b1f3b8b438e566dbe86b667e, type: 3}
+      locked: {fileID: -3595254428087670753, guid: 338dd87274b3a2b4c8a4fd1cedc31b5e, type: 3}
+  - colorState: 61
+    sprites:
+      unmatched: {fileID: -8062472895135806620, guid: 8613f38a479220447b90de827558a844, type: 3}
+      locked: {fileID: -8062472895135806620, guid: 8613f38a479220447b90de827558a844, type: 3}

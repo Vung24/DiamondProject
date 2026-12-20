@@ -1,0 +1,353 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Duplicate Asset Isolation
+  m_EditorClassIdentifier: 
+  m_GroupName: Duplicate Asset Isolation
+  m_GUID: e7e68a7397e64eb4a935dfdebb86b70e
+  m_SerializeEntries:
+  - m_GUID: 10dd21b7e54c2ee4c80aba80057b661b
+    m_Address: Assets/00Game/05OutResource/05UIPopup/out of time/ads.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1283bad5c5ce80e41a2c3f16bc3b4b6b
+    m_Address: Assets/0_VFX/Boost/Materials/Diamond Materials/DM_Glow_Back.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 164e68d8187d54644b5973695626f4ab
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-Medium SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a1fbdf88ac248e4897ac85fba2b4186
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-Bold_Brown.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ea5ca8003930264383c9347e4f37daf
+    m_Address: Assets/00Game/05OutResource/04Album/topics/progressbar 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22778156bdcd1c94497b0df9567023ba
+    m_Address: Assets/00Game/05OutResource/04Album/bgr.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23dac1ac294861f439261d5eee16aa46
+    m_Address: Assets/00Game/05OutResource/00Common/Tutorial/tutorial frame.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e8dcd49d09f53345a5a4823d89840bd
+    m_Address: Assets/00Game/05OutResource/05UIPopup/x button.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3752cece867c66046a0f6630e824f2cd
+    m_Address: Assets/00Game/05OutResource/00Common/green button.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39a8a7dc2cd422740bd79c02af67a4ff
+    m_Address: Assets/0_VFX/Boost/Materials/Food Soft Materials/FS_Circle Light.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39ea2fe485b778e429d3fa5b091ae90d
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-Bold_Green.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43ef2cc72fcba0243bda9aabaf091e44
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-ExtraBold_Green.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44a3e6b69f2a4a71adcc2278a7a52119
+    m_Address: Assets/00Game/03Materials/UI_LevelNodeGrayscale.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 47f562c25a4a0564d8915cdca4ee5312
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-Bold_Normal.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a218731ff6c8cf4d89751935e9d9a55
+    m_Address: Assets/00Game/05OutResource/0Font/Baloo2/Baloo2-Bold.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b4d68dc201aea5498f02e06d3f06bdf
+    m_Address: Assets/00Game/05OutResource/00Common/Tutorial/zoom hand 3.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4cff860f963277245aef9690ab0ec1b7
+    m_Address: Assets/00Game/05OutResource/01InGame/Booster/Vacuum.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50307672d1161d14994128787576da62
+    m_Address: Assets/00Game/05OutResource/05UIPopup/settings/music.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51d642cbd3fb7ca4990671c6dd6cde50
+    m_Address: Assets/00Game/05OutResource/04Album/topics/Topic/animal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5250546956ee64043b1c8d282ceb83d6
+    m_Address: Assets/0_VFX/Boost/Materials/Diamond Materials/DM_Sparkle 1.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ebbe5bf3ca01a44596df3b2924c875b
+    m_Address: Assets/00Game/05OutResource/05UIPopup/add booster/freeze time.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60d086d02dbf6d64e87a233cb814b065
+    m_Address: Assets/00Game/05OutResource/UI_UXHOME/Home/Home/bgr.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61e8a0f1311cf504d8ab8c1cf527bb6e
+    m_Address: Assets/0_VFX/Boost/Textures/Blick/Sparkle_37.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6574f809f61b9a64a83fdddd601e4c82
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-ExtraBold_Blue.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65d744780ca3aa943a2c899b8e65ce32
+    m_Address: Assets/00Game/05OutResource/01InGame/Booster/freeze time.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6821373d8fbb35c4fbb18fabba266806
+    m_Address: Assets/00Game/05OutResource/05UIPopup/add booster/swap 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68e6db2ebdc24f95958faec2be5558d6
+    m_Address: Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e0865a8b22c5b740bd40685af149b98
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-ExtraBold SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 772d04ab1a8456648871c85a09ea969f
+    m_Address: Assets/00Game/05OutResource/00Common/x button.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81408bb82037c174fa067073b586b78e
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-ExtraBold_Pink.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82f220e2257ccb843a6f38e1fe080b61
+    m_Address: Assets/00Game/05OutResource/05UIPopup/add booster/vacuum.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83458dbb251a70b43af35f0cf83cb19a
+    m_Address: Assets/00Game/05OutResource/00Common/Tutorial/zoom hand 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85ed623a5f5eb58428bc1db27363f160
+    m_Address: Assets/00Game/05OutResource/UI_UXHOME/Home/Home/Topbar/frame (1).png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 866a468c102d4b14da87d27b0cb98111
+    m_Address: Assets/00Game/05OutResource/05UIPopup/settings/vibration.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 908a657f0d9740d5b568e55c426dbb46
+    m_Address: Assets/00Game/03Materials/UI_LevelNodeGrayscale.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98439306987483c498ecf1d8210399f7
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-ExtraBold_Brown.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9cd31c28c640c4a4490e4e1defe316c7
+    m_Address: Assets/0_VFX/Boost/Materials/Diamond Materials/DM_Sparkle 2.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1010ac5edee6b244b36bb9451fea225
+    m_Address: Assets/00Game/05OutResource/01InGame/Booster/swap.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a17256d9cc73f7f459004ae6aaf0f4ba
+    m_Address: Assets/00Game/05OutResource/0Font/Baloo2/Baloo2-ExtraBold.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1d3cd0bafae3b34bb4bd219a3e48eb1
+    m_Address: Assets/00Game/05OutResource/05UIPopup/settings/pink button.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a52adc34d7064b44abab5e12de17acdf
+    m_Address: Assets/0_VFX/Boost/Textures/Glow_Light_Crumbs/glow05.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7d910c7ac1e873408d27630e41249de
+    m_Address: Assets/0_VFX/Boost/Textures/Vong_Tron/FS_Circle Light 2.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9e35b41f45964d44aab82b5135b66d1
+    m_Address: Assets/00Game/05OutResource/05UIPopup/Elements/coin.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b12b63f67362bc744a4e1df40e91e2b4
+    m_Address: Assets/0_VFX/Boost/Materials/Food Soft Materials/FS_Back Light 1.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7212befcc61833419e535ca1cafefff
+    m_Address: Assets/00Game/04SO/ShopConfigs/bundle_newbie.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b76b096f1c55ac046b63ef5ceb392741
+    m_Address: Assets/00Game/04SO/Boost/BuyBoostDataSO.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b776732ce6fb025439385aef416b74c1
+    m_Address: Assets/0_VFX/Boost/Textures/Glow_Light_Crumbs/FS_Glow Light.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7a783a67f1021341945d3582083716c
+    m_Address: Assets/00Game/05OutResource/01InGame/Booster/wand.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be0f170c631bf7648af79ed2f82bc9cc
+    m_Address: Assets/00Game/04SO/LevelDatabase.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1bccc0f44cd1134e9b1e3169d79d528
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-ExtraBold_White.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca1a018cb5281a14bb0959195d23cc02
+    m_Address: Assets/00Game/05OutResource/00Common/coin 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca98fc4bb0f959945aa7471d3a642e8e
+    m_Address: Assets/00Game/05OutResource/04Album/topics/fill 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf74c20206c945044a6cdd4c620e94db
+    m_Address: Assets/00Game/05OutResource/00Common/Tutorial/mui ten.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d122989eb6f50bc4ca4dba44c1ac7bd4
+    m_Address: Assets/00Game/05OutResource/05UIPopup/add booster/wand.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1c9dbee33d25d04dad96e0f837a8a06
+    m_Address: Assets/00Game/05OutResource/00Common/Tutorial/touch hand.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8371908fcddd834a8c48816634c7c9b
+    m_Address: Assets/00Game/05OutResource/0Font/UnityFont/Baloo2-Bold SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da473299a4320fe4d838266ff37f424d
+    m_Address: Assets/00Game/05OutResource/00Common/Tutorial/zoom hand 2.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dbb09b0a10f256341b4aefe7468c9615
+    m_Address: Assets/00Game/05OutResource/UI_UXHOME/Home/Home/Topbar/coin.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e12f48e5a920003438d773403ce7cc89
+    m_Address: Assets/0_VFX/Boost/Textures/DM_Textures/Sparkle/DM_Sparkle_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3265ab4bf004d28a9537516768c1c75
+    m_Address: Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f058ab609b4fdc2488e52d9df20316cf
+    m_Address: Assets/00Game/05OutResource/03Shop/newbie bundle 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f23acf62d7d2a284aaccea5897fd8121
+    m_Address: Assets/00Game/05OutResource/05UIPopup/settings/green button.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7e8fcba66786d54f80536be3f4b3f50
+    m_Address: Assets/00Game/05OutResource/03Shop/button.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f920eaf82e6e6914e8d429e9752624ac
+    m_Address: Assets/00Game/05OutResource/0Font/Baloo2/Baloo2-Medium.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fddc617c6796ecb47857dda6f1349f73
+    m_Address: Assets/00Game/05OutResource/05UIPopup/settings/sound.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe393ace9b354375a9cb14cdbbc28be4
+    m_Address: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: c201b5fd59bc72146b9780c5873bcbdf, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5d9a24c6bbad6a047a6bb77f6fce760f, type: 2}
+    - {fileID: 11400000, guid: a3e364778006f67409608f33354b01bc, type: 2}

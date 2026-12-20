@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b715c41b15a16c64e8ee3cd0c4740112, type: 3}
+  m_Name: bundle_remove_ads
+  m_EditorClassIdentifier: 
+  productId: com.diamond.puzzle.game.remove_ads_bundle
+  priceText: $9.99
+  section: 0
+  displayOrder: 20
+  artwork: {fileID: -1460807137715294004, guid: 9ead3e99671304346bb702a3e0c6c6ea, type: 3}
+  showBestValue: 1
+  rewards:
+  - type: 1
+    boosterType: 0
+    quantity: 1
+  - type: 2
+    boosterType: 0
+    quantity: 1
+  - type: 0
+    boosterType: 0
+    quantity: 1500
+  - type: 3
+    boosterType: 1
+    quantity: 4
+  - type: 3
+    boosterType: 2
+    quantity: 4
+  - type: 3
+    boosterType: 3
+    quantity: 4
+  - type: 3
+    boosterType: 4
+    quantity: 4

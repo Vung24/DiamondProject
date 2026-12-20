@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2466d10e10e814b4cbb5fe0dbd98b940, type: 3}
+  m_Name: AllAvatarDataSO
+  m_EditorClassIdentifier:
+  allAvatarDataList:
+  - avatarName: N-1
+    avatarNameID: N-1
+    avatarTransform: {fileID: 0}
+    avatarType: 1
+    avatarSprite: {fileID: -4904326734374447011, guid: 031b38849ea79da4c9ed33e3d378a684, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: N-2
+    avatarNameID: N-2
+    avatarTransform: {fileID: 0}
+    avatarType: 1
+    avatarSprite: {fileID: -8164535966754073536, guid: 6cf9e57b82161524dac8bcaac5780595, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: N-3
+    avatarNameID: N-3
+    avatarTransform: {fileID: 0}
+    avatarType: 1
+    avatarSprite: {fileID: -6740124928323922597, guid: 66892946e3ac1304dbfa4bab9bf5b4cc, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: N-4
+    avatarNameID: N-4
+    avatarTransform: {fileID: 0}
+    avatarType: 1
+    avatarSprite: {fileID: -5610931504497061918, guid: c4cd176ad1ad33c42a0ea4e61569cec5, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: N-5
+    avatarNameID: N-5
+    avatarTransform: {fileID: 0}
+    avatarType: 1
+    avatarSprite: {fileID: -1819621494763861526, guid: 9a278406e4a8d384c9b0efd2eef1e293, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: N-6
+    avatarNameID: N-6
+    avatarTransform: {fileID: 0}
+    avatarType: 1
+    avatarSprite: {fileID: -5140515838333847059, guid: 4a25e3c67b15e2f4291d69ba9d149cfb, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: VIP_1
+    avatarNameID: VIP_1
+    avatarTransform: {fileID: 0}
+    avatarType: 2
+    avatarSprite: {fileID: -6667393116477960159, guid: 310d9041eafd6b94587f9a97f4d34e25, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: VIP_2
+    avatarNameID: VIP_2
+    avatarTransform: {fileID: 0}
+    avatarType: 2
+    avatarSprite: {fileID: -1634538861268159097, guid: 628f8b4f3e01bc34f9fe52894577c343, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: VIP_3
+    avatarNameID: VIP_3
+    avatarTransform: {fileID: 0}
+    avatarType: 2
+    avatarSprite: {fileID: 9121690543825641712, guid: aa8f3b1f48a569441a21795722844a7c, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: VIP_4
+    avatarNameID: VIP_4
+    avatarTransform: {fileID: 0}
+    avatarType: 2
+    avatarSprite: {fileID: -1934985571513097510, guid: f0e3d3640be08774b9fef51cc8b3ccfe, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: R_VIP_1
+    avatarNameID: R_VIP_1
+    avatarTransform: {fileID: 0}
+    avatarType: 0
+    avatarSprite: {fileID: -646667138880913195, guid: 721ac8d7156d4c64b9c4b13be3526008, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: R_VIP_2
+    avatarNameID: R_VIP_2
+    avatarTransform: {fileID: 0}
+    avatarType: 0
+    avatarSprite: {fileID: -7447754216245716247, guid: dc41933db04a4a54fa0a2a33e6c68da8, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: R_VIP_3
+    avatarNameID: R_VIP_3
+    avatarTransform: {fileID: 0}
+    avatarType: 0
+    avatarSprite: {fileID: 6633098791703285295, guid: ed20cedd4f515034cad5d546fb4ad3f7, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: R_VIP_4
+    avatarNameID: R_VIP_4
+    avatarTransform: {fileID: 0}
+    avatarType: 0
+    avatarSprite: {fileID: -250512855140828522, guid: f69566852ce83fc4dac2018c34b86628, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0
+  - avatarName: R_VIP_5
+    avatarNameID: R_VIP_5
+    avatarTransform: {fileID: 0}
+    avatarType: 0
+    avatarSprite: {fileID: 3181551443271754889, guid: 864399777c1e6aa499198946fc061a08, type: 3}
+    frameDefaultSprite: {fileID: -855298285791758126, guid: fa8bde70606bde741855d3bc7297df86, type: 3}
+    isNew: 0

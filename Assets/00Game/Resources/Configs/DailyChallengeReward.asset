@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ba30f7302034b6c98a272e49b7facbd, type: 3}
+  m_Name: DailyChallengeReward
+  m_EditorClassIdentifier: 
+  rewards:
+  - MilestoneDays: 7
+    Reward:
+      Coin: 100
+      InfiniteLifeSeconds: 0
+      Wand: 0
+      Vacuum: 0
+      Swap: 0
+      Freeze: 0
+  - MilestoneDays: 14
+    Reward:
+      Coin: 150
+      InfiniteLifeSeconds: 0
+      Wand: 0
+      Vacuum: 0
+      Swap: 0
+      Freeze: 1
+  - MilestoneDays: 21
+    Reward:
+      Coin: 200
+      InfiniteLifeSeconds: 900
+      Wand: 0
+      Vacuum: 0
+      Swap: 1
+      Freeze: 0
+  - MilestoneDays: 28
+    Reward:
+      Coin: 300
+      InfiniteLifeSeconds: 1800
+      Wand: 1
+      Vacuum: 1
+      Swap: 1
+      Freeze: 1

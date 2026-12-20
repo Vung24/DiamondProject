@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b715c41b15a16c64e8ee3cd0c4740112, type: 3}
+  m_Name: bundle_epic
+  m_EditorClassIdentifier: 
+  productId: com.diamond.puzzle.game.epic_bundle
+  priceText: $19.99
+  section: 1
+  displayOrder: 20
+  artwork: {fileID: 6077956111123939511, guid: 0349d271d080eb14884ac4d7df299f32, type: 3}
+  showBestValue: 0
+  rewards:
+  - type: 0
+    boosterType: 0
+    quantity: 5000
+  - type: 3
+    boosterType: 1
+    quantity: 8
+  - type: 3
+    boosterType: 2
+    quantity: 8
+  - type: 3
+    boosterType: 3
+    quantity: 8
+  - type: 3
+    boosterType: 4
+    quantity: 8
